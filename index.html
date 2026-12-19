@@ -2,215 +2,53 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>benson.h · 认真地不正经</title>
-<meta name="description" content="benson.h 和 Benny：杂志封面与第一季服饰系列「日常研究所」。Seriously unserious.">
-<meta property="og:title" content="benson.h · Seriously unserious.">
-<meta property="og:description" content="benson.h 杂志封面与第一季服饰系列「日常研究所」。">
-<meta property="og:image" content="assets/logo.png">
-<meta name="theme-color" content="#FCB701">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>benson.h · No.01 The Uniform Issue</title>
+<meta name="description" content="benson.h 第一期杂志：Benny 穿上 benson.h 第一季「日常研究所」。阅读杂志，或进入品牌主页。">
+<meta property="og:title" content="benson.h · The Uniform Issue">
+<meta property="og:description" content="Benny 的第一次封面。Seriously unserious. 认真地不正经。">
+<meta property="og:image" content="assets/looks/look-cap.png">
+<meta name="theme-color" content="#161412">
 <link rel="icon" type="image/png" href="assets/benny-head.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;800&family=Jost:wght@400;600;700&family=Noto+Sans+SC:wght@400;700;900&family=Noto+Serif+SC:wght@700;900&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jost:wght@400;500;600&family=Noto+Sans+SC:wght@400;700&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="mag.css">
 </head>
-<body>
+<body class="entry">
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <mask id="mS" style="mask-type:alpha" maskContentUnits="userSpaceOnUse"><image href="assets/silhouette.png" width="700" height="700"/></mask>
-    <mask id="mL" style="mask-type:alpha" maskContentUnits="userSpaceOnUse"><image href="assets/lineart-ink.png" width="700" height="700"/></mask>
-  </defs>
-  <symbol id="head" viewBox="0 0 591 563"><image href="assets/benny-head.png" width="591" height="563"/></symbol>
-  <symbol id="body" viewBox="100 15 585 1025"><image href="assets/benny-full.png" width="700" height="1050"/></symbol>
-  <symbol id="sil" viewBox="0 43 685 598"><rect width="700" height="700" fill="currentColor" mask="url(#mS)"/></symbol>
-  <symbol id="lines" viewBox="0 9 690 680"><rect width="700" height="700" fill="currentColor" mask="url(#mL)"/></symbol>
-  <symbol id="word" viewBox="0 0 360 113"><text x="180" y="84" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="88" letter-spacing="-3" fill="currentColor">benson.h</text></symbol>
-  <symbol id="gl" viewBox="-60 -26 120 52"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><circle cx="-28" cy="0" r="20"/><circle cx="28" cy="0" r="20"/><path d="M-8,-4 Q-4,-12 0,-10 Q4,-12 8,-4"/><path d="M-48,-4 L-56,-8 M48,-4 L56,-8"/></g></symbol>
-</svg>
+<main class="stage">
+  <article class="cover" aria-label="benson.h 第一期封面">
+    <div class="cv-floor"></div>
+    <p class="cv-top"><span>No. 01</span><span>The Uniform Issue</span><span>Winter 2026</span></p>
+    <h1 class="cv-mast">benson.h</h1>
+    <img class="cv-model" src="assets/looks/look-cap.png" alt="封面人物 Benny：黑色眼镜棒球帽，招牌黄 Polo，黑裤子" width="601" height="1032">
 
-<header class="top">
-  <a class="brand" href="#"><img src="assets/benny-head.png" alt="" width="34" height="32"><span>benson.h</span></a>
-  <nav aria-label="页面目录">
-    <a href="#benny">Benny</a>
-    <a href="#magazine">杂志</a>
-    <a href="#apparel">服饰</a>
-    <a href="#drop">首发</a>
-  </nav>
-</header>
-
-<main>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-in">
-    <p class="kicker">Issue No. 01 · Winter 2026</p>
-    <img class="hero-logo" src="assets/logo.png" alt="benson.h" width="600" height="600">
-    <h1>认真地不正经</h1>
-    <p class="hero-en">Seriously unserious.</p>
-    <div class="window">
-      <div class="arch arch-l"><img src="assets/benny-arms.png" alt="双手抱胸的 Benny" loading="lazy"></div>
-      <div class="arch arch-c"><img src="assets/benny-full.png" alt="双手插兜的 Benny"></div>
-      <div class="arch arch-r"><img src="assets/lineart.png" alt="Benny 的侧脸线稿" loading="lazy"></div>
-    </div>
-    <div class="hero-cta">
-      <a class="btn" href="#magazine">翻开杂志</a>
-      <a class="btn btn-ghost" href="#apparel">看服饰系列</a>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="band about" id="benny">
-  <div class="in">
-    <div class="sec-h">
-      <p class="eyebrow">Meet Benny</p>
-      <h2>benson.h 是品牌，Benny 是它的性格</h2>
-      <p>他戴一副空空的圆眼镜，顶着一头卷发，总穿一件黄 Polo。看起来一本正经，其实一直在开小玩笑。</p>
-    </div>
-    <div class="traits">
-      <span>好奇</span><span>酷</span><span>安静地叛逆</span><span>爱玩</span><span>独立</span><span>不完美</span>
-    </div>
-    <div class="three">
-      <div class="card">
-        <div class="ico"><img src="assets/silhouette.png" alt="" loading="lazy"></div>
-        <h3>不对称的发型轮廓</h3>
-        <p>不画五官，只看头发，也能一眼认出是 Benny。</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 120 52" aria-hidden="true"><use href="#gl"/></svg></div>
-        <h3>留白的圆眼镜</h3>
-        <p>镜片是空的。你可以把自己的表情放进去。</p>
-      </div>
-      <div class="card">
-        <div class="ico"><span class="dot"></span></div>
-        <h3>招牌黄</h3>
-        <p>大约 #FCB701。黑、白、黄，再加一点街头的粉。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MAGAZINE -->
-<section class="band mag" id="magazine">
-  <div class="in">
-    <div class="sec-h">
-      <p class="eyebrow">The Magazine</p>
-      <h2>benson.h 杂志 · 第一期</h2>
-      <p>同一个 Benny，四种封面。左边两张是一对：一张认真，一张不正经。</p>
+    <div class="cv-lines cv-left">
+      <p class="cl-kick">Cover story</p>
+      <p class="cl-big">Seriously<br><em>unserious.</em></p>
+      <p class="cl-zh">认真地<br>不正经</p>
+      <p class="cl-sm">Benny 的第一次封面</p>
+      <hr>
+      <p class="cl-kick">The new uniform</p>
+      <p class="cl-sm">日常研究所：<br>第一季八件衣服</p>
     </div>
 
-    <div class="covers">
-
-      <figure>
-        <div class="cv c-lux">
-          <div class="lx-mast">benson.h</div>
-          <div class="lx-rule"></div>
-          <img class="lx-benny" src="assets/benny-full.png" alt="" loading="lazy">
-          <div class="lx-en">Seriously<br>unserious.</div>
-          <div class="lx-zh">认真地<br>不正经</div>
-          <div class="lx-small">Stay curious.<br>Stay a little strange.</div>
-          <svg class="lx-gl" viewBox="0 0 120 52" aria-hidden="true"><use href="#gl"/></svg>
-          <div class="lx-foot"><span>No. 01</span><span>Winter 2026</span></div>
-        </div>
-        <figcaption><b>认真</b> · 安静的高级感。给新品发布和大片。</figcaption>
-      </figure>
-
-      <figure>
-        <div class="cv c-street">
-          <div class="st-pink"></div>
-          <div class="st-out">SERIOUSLY<br>UNSERIOUS</div>
-          <svg class="st-gl" viewBox="0 0 120 52" aria-hidden="true"><use href="#gl"/></svg>
-          <img class="st-benny" src="assets/benny-full.png" alt="" loading="lazy">
-          <div class="st-tag st-tag1">认真地不正经</div>
-          <div class="st-tag st-tag2">STAY A LITTLE STRANGE</div>
-          <div class="st-dot">BENSON<br>.H<br>DROP 01</div>
-          <div class="st-mast">benson.h</div>
-        </div>
-        <figcaption><b>不正经</b> · 街头拼贴。给服饰、滑板和海报。</figcaption>
-      </figure>
-
-      <figure>
-        <div class="cv c-sil">
-          <div class="sl-line"></div>
-          <div class="sl-mast">benson.h</div>
-          <div class="sl-no">No. 01<br>Silhouette issue</div>
-          <div class="sl-head"></div>
-          <div class="sl-en">Seriously<br>unserious.</div>
-          <div class="sl-zh">认真地不正经。<br>Stay yourself.</div>
-          <svg class="sl-gl" viewBox="0 0 120 52" aria-hidden="true"><use href="#gl"/></svg>
-        </div>
-        <figcaption><b>轮廓</b> · 瑞士网格。给吊牌和预告。</figcaption>
-      </figure>
-
-      <figure>
-        <div class="cv c-retro">
-          <div class="rt-frame"></div>
-          <div class="rt-mast">benson.h</div>
-          <div class="rt-sub">THE BENNY ISSUE</div>
-          <div class="rt-arch"><img src="assets/benny-head.png" alt="" loading="lazy"></div>
-          <div class="rt-side rt-l"><svg viewBox="0 0 120 52" aria-hidden="true"><use href="#gl"/></svg>认真地</div>
-          <div class="rt-side rt-r"><svg viewBox="0 0 120 52" aria-hidden="true"><use href="#gl"/></svg>不正经</div>
-          <div class="rt-en">Seriously unserious.</div>
-          <div class="rt-foot">STAY YOURSELF · NO. 01</div>
-        </div>
-        <figcaption><b>复古对称</b> · 粉色与薄荷绿。给贴纸和小玩具。</figcaption>
-      </figure>
-
+    <div class="cv-lines cv-right">
+      <p class="cl-num">06</p>
+      <p class="cl-sm">套造型，<br>一个所员</p>
+      <hr>
+      <p class="cl-kick">Stay curious.<br>Stay a little<br>strange.</p>
     </div>
-  </div>
-</section>
 
-<!-- APPAREL -->
-<section class="band apparel" id="apparel">
-  <div class="in">
-    <div class="sec-h">
-      <p class="eyebrow">Collection 01</p>
-      <h2>服饰系列：日常研究所</h2>
-      <p>Benny 是这间研究所唯一的所员。他每天一本正经地研究小事：咖啡为什么会凉，袜子为什么总少一只。所以这一季的衣服像一套制服：版型认真，图案不正经。</p>
-    </div>
-    <div class="rules">
-      <div class="rule"><b>版型认真</b><span>只做经典款：T 恤、Polo、卫衣、夹克。</span></div>
-      <div class="rule"><b>图案不正经</b><span>袖子上的字，左右不一样的袜子，戴在头上的卷发。</span></div>
-      <div class="rule"><b>只用三样东西</b><span>轮廓、留白眼镜、招牌黄。每件最多用两样。</span></div>
-    </div>
-    <div class="grid" id="grid"></div>
-    <p class="note">图为设计效果图，实物以最终样衣为准。</p>
-  </div>
-</section>
+    <div class="cv-code" aria-hidden="true"><span class="bars"></span><span>BH · 01</span></div>
 
-<!-- DROP -->
-<section class="band drop" id="drop">
-  <div class="in">
-    <div class="sec-h">
-      <p class="eyebrow">Drop 01</p>
-      <h2>首发三件</h2>
-      <p>第一批先上最日常的三件。Polo、卫衣和夹克会在下一批推出。</p>
-    </div>
-    <div class="picks">
-      <a class="pick" href="#p-tee"><span class="n">01</span><h3>招牌 T 恤</h3><p>白底，左胸小 Benny，背后大 Benny。认识 Benny 的第一件。</p></a>
-      <a class="pick" href="#p-cap"><span class="n">02</span><h3>留白眼镜棒球帽</h3><p>正面只有一副黄色眼镜。均码，谁都能戴。</p></a>
-      <a class="pick" href="#p-tote"><span class="n">03</span><h3>线稿帆布袋</h3><p>Benny 的黑色线稿，加一行“认真地不正经”。</p></a>
-    </div>
-  </div>
-</section>
-
-<!-- MANIFESTO -->
-<section class="manifesto">
-  <svg class="m-gl" viewBox="0 0 120 52" aria-hidden="true"><use href="#gl"/></svg>
-  <p>Stay curious.<br>Stay a little strange.<br>Stay yourself.</p>
-  <p class="m-zh">保持好奇，保持一点奇怪，做你自己。</p>
-</section>
-
+    <nav class="cv-choose" aria-label="选择">
+      <a class="go go-read" href="magazine.html"><b>阅读杂志</b><small>Read the issue</small></a>
+      <a class="go go-home" href="home.html"><b>进入主页</b><small>Visit benson.h</small></a>
+    </nav>
+  </article>
 </main>
 
-<footer>
-  <img src="assets/logo.png" alt="benson.h" width="120" height="120" loading="lazy">
-  <p>Seriously unserious. 认真地不正经。</p>
-  <p class="small">© 2026 benson.h · Benny 形象与 benson.h 标志版权所有</p>
-</footer>
-
-<script src="apparel.js"></script>
 </body>
 </html>
